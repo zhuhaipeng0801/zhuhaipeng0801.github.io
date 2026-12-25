@@ -15,14 +15,15 @@ window.publicationData = {
       "pages": "",
       "doi": "10.1016/j.foar.2026.10.006",
       "url": "https://www.sciencedirect.com/science/article/pii/S2095263526002219",
-      "summaryZh": "本文考察地下商业街入口空间环境如何影响行人进入时的印象。",
-      "summaryEn": "This paper examines how the environment of entrance spaces shapes pedestrians' impressions of entering underground shopping streets.",
-      "abstract": "",
-      "pdf": "",
-      "thumbnail": "",
+      "abstractZh": "地下商业街是高密度城市可持续发展的重要空间资源，但环境不足和负面心理印象可能降低行人的使用意愿。本文以成都和大连三个地下商业区的14处入口为对象，收集383份有效问卷，并结合语义差异评价、空间与物理环境测量、因子分析及回归分析，探讨入口环境与行人印象的关系。研究识别出环境积极性、空间通透性、场所可靠性和视觉丰富性四类感知因素；其中环境积极性对总体评价的影响最显著。空间参数、物理环境条件及性别和地区差异也与感知评价相关。研究为改善地下商业街入口的吸引力和使用体验提供了实证依据。",
+      "abstract": "Underground shopping streets are a critical strategy for sustainable urban development, particularly in densely populated city centers. However, pedestrians often exhibit lower willingness to use underground spaces than comparable above-ground facilities due to inherent environmental deficiencies and negative psychological impressions. As the transitional threshold connecting above-ground and underground environments, the entrance space plays a key role in mitigating resistance and enhancing the walking experience. This study aims to identify the perceptual factors of underground entrance environments and examine their relationships with pedestrians' impression-related evaluations. Semantic differential surveys were conducted at 14 entrances across three typical underground commercial districts, collecting 383 valid questionnaires. Factor analysis extracted four perceptual factors: environmental positivity, spatial permeability, place reliability, and visual richness. Multiple regression, correlation analysis, and partial least-squares regression revealed that environmental positivity was the dominant factor influencing overall evaluation, while spatial parameters and physical conditions were significantly associated with perceptual scores. Furthermore, gender and regional differences moderated these relationships. The findings provide empirical evidence and design guidance for optimizing entrance spaces to enhance the attractiveness and utilization rate of underground commercial streets.",
+      "pdf": "/publications/pdfs/foar2026-10006.pdf",
+      "thumbnail": "/publications/thumbnails/FOAR2026-10006-figure1.png",
       "cite": "/publications/citations/foar2026-10006.bib",
       "missing": false,
-      "future": false
+      "future": false,
+      "previewPage": 4,
+      "previewSelection": "figure-1-research-framework"
     },
     {
       "key": "JE4JDMTQ",

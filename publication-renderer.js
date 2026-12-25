@@ -8,7 +8,7 @@ window.renderPublications = function ({prefix, t, slug, e}) {
     ...sourcePapers.filter(p => p.type === 'thesis')
   ];
   const meta = p => [p.journal, p.year, (p.volume || '') + (p.issue ? '(' + p.issue + ')' : ''), p.pages].filter(Boolean).join(' · ');
-  const description = p => p.abstract || (p.summaryZh ? t(p.summaryZh, p.summaryEn) : '');
+  const description = p => p.abstractZh ? t(p.abstractZh, p.abstract) : p.abstract || (p.summaryZh ? t(p.summaryZh, p.summaryEn) : '');
   const role = p => p.correspondingAuthor ? `<p class="output-metadata">${t('通讯作者：','Corresponding author: ')}${e(p.correspondingAuthor)}</p>` : '';
   const actions = p => `<div class="publication-actions">${p.pdf ? `<a href="${e(p.pdf)}" target="_blank" rel="noopener">PDF</a>` : ''}${p.cite ? `<a href="${e(p.cite)}" download>Cite</a>` : ''}${p.doi ? `<a href="https://doi.org/${e(p.doi)}" target="_blank" rel="noopener">DOI</a>` : p.url ? `<a href="${e(p.url)}" target="_blank" rel="noopener">${t('来源','Source')}</a>` : ''}</div>`;
   const note = p => p.type === 'conferencePaper' ? t('会议论文／扩展摘要 · 已录用口头报告，最终稿已提交；会议日期：','Conference paper / extended abstract · Accepted for oral presentation; final submission completed. Conference dates: ')+p.eventDates : p.type === 'thesis' ? t('学位论文；Zotero 所记日期与学位授予年份尚待核对。','Thesis; the Zotero date and degree-award year remain to be checked.') : p.future ? t('卷期日期：2026年12月；以正式出版页面为准。','Issue date: December 2026; please consult the publisher’s record.') : '';
