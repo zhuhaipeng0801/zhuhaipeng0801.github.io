@@ -1,6 +1,29 @@
-// Local Zotero metadata with supplied-PDF verification; no Zotero writes.
+// Publication metadata from local records and publisher sources; no Zotero writes.
 window.publicationData = {
   "papers": [
+    {
+      "key": "FOAR2026-10006",
+      "title": "How the entrance space environment influences pedestrians' impressions of entering underground shopping streets",
+      "type": "journalArticle",
+      "year": "2026",
+      "date": "2026-12-18",
+      "authors": "Zongchao Gu, Yuxuan Liu, Wenxue Xing, Xiaojing Sun, Umeda Ishan Abeygunawardhana, Haipeng Zhu",
+      "correspondingAuthor": "Haipeng Zhu",
+      "journal": "Frontiers of Architectural Research",
+      "volume": "",
+      "issue": "",
+      "pages": "",
+      "doi": "10.1016/j.foar.2026.10.006",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2095263526002219",
+      "summaryZh": "本文考察地下商业街入口空间环境如何影响行人进入时的印象。",
+      "summaryEn": "This paper examines how the environment of entrance spaces shapes pedestrians' impressions of entering underground shopping streets.",
+      "abstract": "",
+      "pdf": "",
+      "thumbnail": "",
+      "cite": "/publications/citations/foar2026-10006.bib",
+      "missing": false,
+      "future": false
+    },
     {
       "key": "JE4JDMTQ",
       "title": "Underground pedestrian systems and citizens solar exposure risk during urban heatwaves: quantitative analysis and modeling",
